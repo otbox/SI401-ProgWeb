@@ -1,14 +1,14 @@
 
 function StartGame () {
-    let PlayerName1I = document.getElementById("Player1Tf").value
-    let PlayerName2I = document.getElementById("Player2Tf").value
+    PlayerName1I = document.getElementById("Player1Tf").value
+    PlayerName2I = document.getElementById("Player2Tf").value
 
-
+    document.getElementById("TurnText").textContent = "Turno de " + PlayerName1I
     document.getElementById("PlayersName").textContent = PlayerName1I  + "(O) X " + PlayerName2I + "(X)";
     document.getElementById("Menu").style.display = "none"
 }
 
-Turn = false;
+Turn = true;
 Board = new Array(9);
 
 
@@ -28,13 +28,13 @@ function verifyWin() {
         for (const d of c) {
             if (Board[d] == "X"){
                 if (++a > 2) {
-                    alert("Ganhou Jogador X");
+                    alert("Ganhou Jogador " + PlayerName1I);
                     end = true;
                 }
             }
             if (Board[d] == "O"){
                 if (++aa > 2) {
-                    alert("Ganhou Jogador O");
+                    alert("Ganhou Jogador " + PlayerName2I);
                     end = true;
                 }
             }
@@ -59,7 +59,7 @@ function Place(a) {
     if (buttonText == "" && !gameEnd) {
         Board[a] = Turn ? "X" : "O";
         document.getElementById(a).textContent = Turn ? "X" : "O";
-        document.getElementById("TurnText").textContent = !Turn ? "Turno de X" : "Turno de O";
+        document.getElementById("TurnText").textContent = !Turn ? "Turno de " + PlayerName1I : "Turno de " + PlayerName2I;
         Turn ? Turn = false : Turn = true;
     }
     gameEnd = verifyWin();
