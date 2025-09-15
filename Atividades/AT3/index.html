@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <title>Jogo da Velha</title>
+  </head>
+  <body>
+    <header>
+      <h1>Jogo da Memória</h1>
+    </header>
+    <div id="Menu">
+      <div class="input">
+        <div>
+          <label for="Player1Tf">Jogador 1</label>
+          <input type="text" name="Player1Tf" id="Player1Tf" />
+        </div>
+        <div>
+          <label for="Player2Tf">Jogador 2</label>
+          <input type="text" name="Player2Tf" id="Player2Tf" />
+        </div>
+      </div>
+      <button id="startGame" onclick="StartGame()">Iniciar Jogo</button>
+    </div>
+    <main>
+      <div class="initialGame">
+        <button id="settings" onclick="showConfig()">Novo Jogo</button>
+
+        <p id="PlayersName">Players</p>
+        <p id="TurnText">Turno de O</p>
+
+        <div class="GameBoard">
+          <button onclick="Place(1)" id="1"></button><button onclick="Place(2)" id="2"></button
+          ><button onclick="Place(3)" id="3"></button><button onclick="Place(4)" id="4"></button
+          ><button onclick="Place(5)" id="5"></button><button onclick="Place(6)" id="6"></button
+          ><button onclick="Place(7)" id="7"></button><button onclick="Place(8)" id="8"></button
+          ><button onclick="Place(9)" id="9"></button>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

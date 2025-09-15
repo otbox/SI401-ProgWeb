@@ -1,3 +1,4 @@
+<!-- Correto -->
 <!DOCTYPE html>
 <html lang="pt-br">
   <head>
@@ -16,86 +17,542 @@
   </head>
   <body>
     <header style="background-color: rgb(255, 205, 205)" class="post-it">
+      <a href="index.html">
+        <img
+          src="./assets/casa.png"
+          class="icon iconbutton"
+          alt="ícone de retornar"
+        />
+      </a>
       <h1 class="tillana-extrabold">SI401 - Programação para Web</h1>
     </header>
     <main>
       <nav>
-        <!-- 
-            <a href="https://moodle.ggte.unicamp.br/pluginfile.php/4267683/mod_resource/content/22/Unidade08_CSS.pdf?forcedownload=1" class="embed_file_button button_download" id="downloadbutton_613826" data-cmid="613826" data-command="download">
-            <i class="icon fa fa-cloud-download fa-fw " title="Download" role="img" aria-label="Download"></i>
-        <div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></a> -->
-        <a
-          href="https://moodle.ggte.unicamp.br/pluginfile.php/4267683/mod_resource/content/22/Unidade08_CSS.pdf?forcedownload=1"
-          class="post-it-button"
-        >
-        <div>
+        <!-- Tópico 1 -->
+        <a href="#popup-topico1" class="open-popup">
+          <div class="post-it-button">
             <img
               class="icon"
               src="./assets/escrever.png"
               alt="ícone de Tópico 1"
-              />
-              <h3 class="kalam-regular">Tópico 1</h3>
-              <div class="post-it-tap"></div>
-            </div>
+            />
+            <h3 class="kalam-regular">Tópico 1: Introdução</h3>
+            <div class="post-it-tap"></div>
+          </div>
         </a>
-        <a href="material.html" class="post-it-button">
-            <div>
-                <img
-                class="icon"
-                src="./assets/escrever.png"
-                alt="ícone de Tópico 2"
-                />
-                <h3 class="kalam-regular">Tópico 2</h3>
-                <div class="post-it-tap"></div>
-            </div>
+
+        <div id="popup-topico1" class="popup-overlay">
+          <div class="popup post-it">
+            <h2>Tópico 1: Introdução</h2>
+            <p>
+              Notas de aula, material complementar e atividades relacionados à
+              <strong>Unidade 1</strong> do Plano de Ensino.
+            </p>
+
+            <ul>
+              <li><strong>Notas de Aula</strong></li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267659/mod_resource/content/18/Unidade01_Introdu%C3%A7%C3%A3o.pdf"
+                  target="_blank"
+                >
+                  Aula: Unidade 1 (Introdução) [PDF]
+                </a>
+              </li>
+              <li><strong>Material Complementar</strong></li>
+              <li>
+                <a
+                  href="https://www.rfc-editor.org/rfc/rfc9110.html"
+                  target="_blank"
+                >
+                  RFC 9110 - HTTP Semantics
+                </a>
+              </li>
+              <li>
+                <a
+                  href="http://news.netcraft.com/archives/category/web-server-survey/"
+                  target="_blank"
+                >
+                  Netcraft - Web Server Survey
+                </a>
+              </li>
+              <li>
+                <a href="http://www.w3schools.com" target="_blank">
+                  W3Schools Online Web Tutorials
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://developers.google.com/web/tools/chrome-devtools/"
+                  target="_blank"
+                >
+                  Chrome DevTools
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Overview"
+                  target="_blank"
+                >
+                  Mozilla Developer Network: Uma visão geral do HTTP
+                </a>
+              </li>
+            </ul>
+
+            <a href="#" class="close-popup">&times;</a>
+            <div class="post-it-tap" style="background-color: white;"></div>
+          </div>
+        </div>
+
+        <!-- Tópico 2 -->
+        <a href="#popup-topico2" class="open-popup">
+          <div class="post-it-button">
+            <img
+              class="icon"
+              src="./assets/escrever.png"
+              alt="ícone de Tópico 2"
+            />
+            <h3 class="kalam-regular">Tópico 2: HTML</h3>
+            <div class="post-it-tap"></div>
+          </div>
         </a>
-        <a href="material.html" class="post-it-button">
-            <div>
-                <img
-                class="icon"
-                src="./assets/escrever.png"
-                alt="ícone de Tópico 3"
-                />
-                <h3 class="kalam-regular">Tópico 3</h3>
-                <div class="post-it-tap"></div>
-            </div>
-            <a href="#popup-topico1" class="open-popup">Open Popup</a>
-            <div id="popup-topico1" class="popup-overlay">
-              <div class="popup post-it">
-                <h2>Popup Title</h2>
-                <p>This is a popup made only with HTML and CSS!</p>
-                <a href="#" class="close-popup">&times;</a>
-              </div>
-            </div>
+
+        <div id="popup-topico2" class="popup-overlay">
+          <div class="popup post-it">
+            <h2>Tópico 2: HTML</h2>
+            <p>
+              Notas de aula, material complementar e atividades relacionados às
+              <strong>unidades 2, 3, 4 e 5</strong> do Plano de Ensino.
+            </p>
+
+            <ul>
+              <li><strong>Notas de Aula</strong></li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267667/mod_resource/content/26/Unidade02_HTML.pdf"
+                  target="_blank"
+                >
+                  Aula: Unidade 2 (HTML) [PDF]
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267668/mod_resource/content/19/Unidade03_HTML.pdf"
+                  target="_blank"
+                >
+                  Aula: Unidade 3 (HTML) [PDF]
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267669/mod_resource/content/21/Unidade04_HTML.pdf"
+                  target="_blank"
+                >
+                  Aula: Unidade 4 (HTML) [PDF]
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267670/mod_resource/content/22/Unidade05_HTML.pdf"
+                  target="_blank"
+                >
+                  Aula: Unidade 5 (HTML) [PDF]
+                </a>
+              </li>
+
+              <li><strong>Resolução para os Exercícios Sugeridos</strong></li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/mod/resource/view.php?id=613815&redirect=1"
+                  target="_blank"
+                >
+                  HTML: Exercício Sugerido 1 [ZIP]
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/mod/resource/view.php?id=613816&redirect=1"
+                  target="_blank"
+                >
+                  HTML: Exercício Sugerido 2 [ZIP]
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/mod/resource/view.php?id=613817&redirect=1"
+                  target="_blank"
+                >
+                  HTML: Exercício Sugerido 3 [ZIP]
+                </a>
+              </li>
+
+              <li><strong>Material Complementar</strong></li>
+              <li>
+                <a href="http://w3schools.com/html/default.asp" target="_blank">
+                  W3Schools HTML Tutorial
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/pt-BR/docs/Web/HTML"
+                  target="_blank"
+                >
+                  Mozilla Developer Network: HTML
+                </a>
+              </li>
+              <li>
+                <a href="http://www.w3.org/TR/html4/" target="_blank">
+                  W3C HTML 4.01 Specification
+                </a>
+              </li>
+              <li>
+                <a href="https://html.spec.whatwg.org/" target="_blank">
+                  WHATWG/W3C HTML Living Standard
+                </a>
+              </li>
+            </ul>
+
+            <a href="#" class="close-popup">&times;</a>
+            <div class="post-it-tap" style="background-color: white;"></div>
+          </div>
+        </div>
+
+        <!-- Tópico 3 -->
+        <a href="#popup-topico3" class="open-popup">
+          <div class="post-it-button">
+            <img
+              class="icon"
+              src="./assets/escrever.png"
+              alt="ícone de Tópico 3"
+            />
+            <h3 class="kalam-regular">Tópico 3: CSS</h3>
+            <div class="post-it-tap"></div>
+          </div>
         </a>
-        <a href="material.html" class="post-it-button">
-            <div>
+
+        <div id="popup-topico3" class="popup-overlay">
+          <div class="popup post-it">
+            <h2>Tópico 3: CSS</h2>
+            <p>
+              Notas de aula, exemplos, exercícios e material complementar
+              relacionados às <strong>unidades 6, 7 e 8</strong> do Plano de
+              Ensino.
+            </p>
+
+            <ul>
+              <li><strong>Notas de Aula</strong></li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267681/mod_resource/content/19/Unidade06_CSS.pdf"
+                  target="_blank"
+                >
+                  Aula: Unidade 6 (CSS) [PDF]
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267682/mod_resource/content/19/Unidade07_CSS.pdf"
+                  target="_blank"
+                >
+                  Aula: Unidade 7 (CSS) [PDF]
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267683/mod_resource/content/22/Unidade08_CSS.pdf"
+                  target="_blank"
+                >
+                  Aula: Unidade 8 (CSS) [PDF]
+                </a>
+              </li>
+
+              <li><strong>Exemplos feitos em Sala de Aula</strong></li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/mod/resource/view.php?id=613828&redirect=1"
+                  target="_blank"
+                >
+                  Exemplo 01: Folhas de Estilo [ZIP]
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/mod/resource/view.php?id=613829&redirect=1"
+                  target="_blank"
+                >
+                  Exemplo 02: Layouts [ZIP]
+                </a>
+              </li>
+
+              <li><strong>Resolução para os Exercícios Sugeridos</strong></li>
+              <li>(Disponível na seção do Moodle correspondente)</li>
+
+              <li><strong>Material Complementar</strong></li>
+              <li>
+                <a href="http://w3schools.com/css/default.asp" target="_blank">
+                  W3Schools CSS Tutorial
+                </a>
+              </li>
+              <li>
+                <a href="http://www.w3.org/Style/CSS/" target="_blank">
+                  W3C – Cascade Style Sheets
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/pt-BR/docs/Web/CSS"
+                  target="_blank"
+                >
+                  Mozilla Developer Network – CSS
+                </a>
+              </li>
+              <li>
+                <a
+                  href="http://www.456bereastreet.com/archive/200502/efficient_css_with_shorthand_properties/"
+                  target="_blank"
+                >
+                  Efficient CSS with shorthand properties
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Introduction"
+                  target="_blank"
+                >
+                  Introdução a Layouts em CSS
+                </a>
+              </li>
+            </ul>
+
+            <a href="#" class="close-popup">&times;</a>
+            <div class="post-it-tap" style="background-color: white;"></div>
+          </div>
+        </div>
+
+        <!-- Tópico 4 -->
+        <a href="#popup-topico4" class="open-popup">
+          <div class="post-it-button">
             <img
               class="icon"
               src="./assets/escrever.png"
               alt="ícone de Tópico 4"
             />
-            <h3 class="kalam-regular">Tópico 4</h3>
+            <h3 class="kalam-regular">Tópico 4: Front-End com JavaScript</h3>
             <div class="post-it-tap"></div>
           </div>
         </a>
-        <a href="material.html" class="post-it-button">
-          <div>
+
+        <div id="popup-topico4" class="popup-overlay">
+          <div class="popup post-it">
+            <h2>Tópico 4: Front-End com JavaScript</h2>
+
+            <p><strong>Notas de Aula</strong></p>
+            <ul>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267704/mod_resource/content/16/Unidade09_JavaScript.pdf"
+                  target="_blank"
+                >
+                  Aula: Unidade 9 (JavaScript)
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267705/mod_resource/content/16/Unidade10_JavaScript.pdf"
+                  target="_blank"
+                >
+                  Aula: Unidade 10 (JavaScript)
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267706/mod_resource/content/18/Unidade11_JavaScript.pdf"
+                  target="_blank"
+                >
+                  Aula: Unidade 11 (JavaScript)
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267707/mod_resource/content/19/Unidade12_JavaScript.pdf"
+                  target="_blank"
+                >
+                  Aula: Unidade 12 (JavaScript)
+                </a>
+              </li>
+            </ul>
+
+            <p><strong>Resolução para os Exercícios Sugeridos</strong></p>
+            <p>(Disponível na plataforma Moodle)</p>
+
+            <p><strong>Material Complementar</strong></p>
+            <ul>
+              <li>
+                <a
+                  href="http://www.w3schools.com/js/default.asp"
+                  target="_blank"
+                >
+                  W3Schools JavaScript Tutorial
+                </a>
+              </li>
+              <li>
+                <a
+                  href="http://www.ecma-international.org/publications/standards/Ecma-262.htm"
+                  target="_blank"
+                >
+                  Standard ECMA-262: ECMAScript Language Specification
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+                  target="_blank"
+                >
+                  Mozilla Developer Network – JavaScript
+                </a>
+              </li>
+            </ul>
+
+            <a href="#" class="close-popup">&times;</a>
+            <div class="post-it-tap" style="background-color: white;"></div>
+          </div>
+        </div>
+
+        <!-- Tópico 5 -->
+        <!-- Tópico 5 -->
+        <a href="#popup-topico5" class="open-popup">
+          <div class="post-it-button">
             <img
               class="icon"
               src="./assets/escrever.png"
               alt="ícone de Tópico 5"
             />
-            <h3 class="kalam-regular">Tópico 5</h3>
+            <h3 class="kalam-regular">Tópico 5: Back-End com PHP e AJAX</h3>
             <div class="post-it-tap"></div>
           </div>
         </a>
-        <a href="material.html" class="post-it-button">
-          <div>
+
+        <div id="popup-topico5" class="popup-overlay">
+          <div class="popup post-it">
+            <h2>Tópico 5: Back-End com PHP e AJAX</h2>
+
+            <p><strong>Aulas</strong></p>
+            <ul>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267717/mod_resource/content/13/Unidade13_PHP.pdf"
+                  target="_blank"
+                  >Unidade 13 (PHP)</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267718/mod_resource/content/15/Unidade14_PHP.pdf"
+                  target="_blank"
+                  >Unidade 14 (PHP)</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267719/mod_resource/content/18/Unidade15_PHP.pdf"
+                  target="_blank"
+                  >Unidade 15 (PHP)</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267720/mod_resource/content/19/Unidade16_PHP.pdf"
+                  target="_blank"
+                  >Unidade 16 (PHP)</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267721/mod_resource/content/20/Unidade17_PHP.pdf"
+                  target="_blank"
+                  >Unidade 17 (PHP)</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267722/mod_resource/content/19/Unidade18_PHP.pdf"
+                  target="_blank"
+                  >Unidade 18 (PHP)</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/pluginfile.php/4267723/mod_resource/content/22/Unidade19_AJAX.pdf"
+                  target="_blank"
+                  >Unidade 19 (AJAX com PHP e JS)</a
+                >
+              </li>
+            </ul>
+
+            <p><strong>Resolução para os Exercícios Sugeridos</strong></p>
+            <p>Códigos-fonte de exemplo:</p>
+            <ul>
+              <li>
+                <a
+                  href="https://moodle.ggte.unicamp.br/mod/resource/view.php?id=613872"
+                  target="_blank"
+                  >Exemplo de AJAX (ZIP)</a
+                >
+              </li>
+            </ul>
+
+            <p><strong>Material Complementar</strong></p>
+            <ul>
+              <li>
+                <a href="http://w3schools.com/php/default.asp" target="_blank"
+                  >W3Schools PHP Tutorial</a
+                >
+              </li>
+              <li>
+                <a href="http://php.net/manual/pt_BR/" target="_blank"
+                  >PHP Manual Oficial</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://link.springer.com/book/10.1007/978-1-4842-1730-6"
+                  target="_blank"
+                  >Livro: Prettyman - Learn PHP 7</a
+                >
+              </li>
+              <li>
+                <a href="http://www.hackingwithphp.com/" target="_blank"
+                  >Livro: Hudson - Hacking with PHP</a
+                >
+              </li>
+              <li>
+                <a
+                  href="http://ptgmedia.pearsoncmg.com/images/013147149X/downloads/013147149X_book.pdf"
+                  target="_blank"
+                  >Livro: Gutmans et al. - PHP5 Power Programming</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/Guide/AJAX/Getting_Started"
+                  target="_blank"
+                  >Mozilla Developer Network – AJAX</a
+                >
+              </li>
+            </ul>
+
+            <a href="#" class="close-popup">&times;</a>
+            <div class="post-it-tap" style="background-color: white;"></div>
+          </div>
+        </div>
+
+        <!-- Tópico Complementar -->
+        <a href="#popup-topicoc" class="open-popup">
+          <div class="post-it-button">
             <img
               class="icon"
               src="./assets/escrever.png"
-              alt="ícone de Tópico 6"
+              alt="ícone de Tópico Complementar"
             />
             <h3 class="kalam-regular">
               Tópico Complementar: Acessibilidade na Web
@@ -103,6 +560,91 @@
             <div class="post-it-tap"></div>
           </div>
         </a>
+
+        <div id="popup-topicoc" class="popup-overlay">
+          <div class="popup post-it">
+            <h2>Tópico Complementar: Acessibilidade na Web</h2>
+            <p>
+              Um aspecto importante do desenvolvimento Web é a
+              <strong>acessibilidade</strong>. Quando projetada corretamente,
+              uma aplicação pode ser utilizada por pessoas com diferentes
+              deficiências. No entanto, na prática, a acessibilidade muitas
+              vezes é deixada em segundo plano.
+            </p>
+            <p>
+              Como não será possível explorar este tema a fundo na disciplina,
+              segue <strong>material extra</strong>. Recomenda-se pelo menos a
+              leitura de "<em>Accessibility Fundamentals Overview</em>" do W3C.
+            </p>
+            <p><strong>Livro recomendado:</strong></p>
+            <ul>
+              <li>
+                Ferraz, Reinaldo.
+                <em
+                  >Acessibilidade na Web - Boas práticas para construir sites e
+                  aplicações acessíveis</em
+                >. Casa do Código, São Paulo, 2020.
+              </li>
+            </ul>
+
+            <ul>
+              <li>
+                <a href="https://www.w3.org/WAI/" target="_blank">
+                  W3C: Web Accessibility Initiative (WAI)
+                </a>
+              </li>
+              <li>
+                <a href="https://www.w3.org/WAI/fundamentals/" target="_blank">
+                  W3C - WAI: Accessibility Fundamentals Overview
+                </a>
+              </li>
+              <li>
+                <a href="https://www.w3.org/TR/WCAG/" target="_blank">
+                  W3C: Web Content Accessibility Guidelines (WCAG)
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.edx.org/course/web-accessibility-introduction"
+                  target="_blank"
+                >
+                  Curso gratuito: Introduction to Web Accessibility (W3C - WAI)
+                </a>
+                – 4 semanas (~20h), certificado pago.
+              </li>
+              <li>
+                <a href="https://webaim.org/" target="_blank">
+                  WebAIM: Web Accessibility in Mind
+                </a>
+              </li>
+              <li>
+                <a href="https://wave.webaim.org/" target="_blank">
+                  WAVE: Web Accessibility Evaluation Tool
+                </a>
+                – Ferramentas para avaliação de acessibilidade em sites.
+              </li>
+              <li>
+                <a
+                  href="https://developers.google.com/web/fundamentals/accessibility"
+                  target="_blank"
+                >
+                  Google Developers: Fundamentos de Acessibilidade para Web
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/Accessibility"
+                  target="_blank"
+                >
+                  Mozilla Developer Network: Accessibility
+                </a>
+              </li>
+            </ul>
+
+            <a href="#" class="close-popup">&times;</a>
+            <div class="post-it-tap" style="background-color: white;"></div>
+          </div>
+        </div>
       </nav>
     </main>
   </body>

@@ -1,3 +1,4 @@
+/* Correto */
 .post-it {
     background-color: #fffacd;
     padding: 1.5em;
@@ -22,7 +23,7 @@
     margin: 0rem 1em 1em 0em;
     box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
     position: relative; 
-    z-index: -1;
+    /* z-index: -1; */
     transition: transform 0.3s ease-out;
     color: rgb(85, 85, 85);
     overflow: hidden;
@@ -30,6 +31,11 @@
 
 .post-it-button:hover {
     animation: bounce 2s infinite forwards; 
+    cursor: pointer;
+}
+
+.iconbutton:hover {
+      animation: bounce 2s infinite forwards; 
     cursor: pointer;
 }
 
@@ -78,7 +84,48 @@
     box-shadow: -2px -2px 5px rgba(0, 0, 0, 0.2);
 }
 
-.post-it-button .icon {
+.icon {
     width: 2.5rem;
     height: 2.5rem;
 }
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  z-index: 1;
+  overflow-y: auto;
+}
+
+ .popup-overlay:target {
+  opacity: 1;
+  pointer-events: auto;
+}  
+
+ .popup {
+  background: white;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  max-width: 35rem;
+  margin: 100px auto;
+  padding: 20px;
+  position: relative;
+  z-index: 3;
+  padding: 2rem;
+}
+
+ .close-popup {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  text-decoration: none;
+  font-size: 24px;
+  color: #333;
+}   
